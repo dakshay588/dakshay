@@ -1154,3 +1154,8 @@ main, header, footer {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Layout refinements for the verified single certification and GitHub contact card. */
+#certifications .certs-grid{grid-template-columns:minmax(280px,560px);justify-content:center}
+#contact .contact-grid{grid-template-columns:minmax(280px,560px);justify-content:center}
